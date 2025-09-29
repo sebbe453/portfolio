@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UX Designer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Portfolio</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">Om mig</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#case-studies" class="nav-link">Case Studies</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Kontakt</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-name">Sebastian Fredriksson</h1>
+                    <h2 class="hero-title">UX-Designer</h2>
+                    <p class="hero-tagline">Jag designar engagerande digitala upplevelser som kombinerar funktion, lekfullhet och användarvänlighet.</p>
+                    <a href="#contact" class="cta-button">Kontakta mig</a>
+                </div>
+                <div class="hero-image">
+                    <img src="jag.jpg" alt="Sebastian Fredriksson - UX Designer" class="profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="case-studies">
+        <div class="container">
+            <h2 class="section-title">Case Studies</h2>
+            <div class="case-studies-grid">
+                <!-- Wild Zoo Party -->
+                <div class="case-study-card">
+                    <div class="case-study-image">
+                        <img src="wildzooparty.png" alt="Wild Zoo Party - Färgstarkt speldesign med djurkaraktärer på surfbräda" class="case-image">
+                    </div>
+                    <div class="case-study-content">
+                        <h3 class="case-study-title">Wild Zoo Party</h3>
+                        <p class="case-study-description">Ett färgstarkt och lekfullt projekt som kombinerar partyspel med tävling. Fokus låg på att skapa en kombination av det sociala från partyspel med tävlingsmoment.</p>
+                        <a href="https://www.figma.com/proto/dx5HWFJel8ZawsjhRPp4Iq/Case-Study---Wild-Zoo-Party?node-id=2-339&p=f&t=XuymhKbtqa3EHslO-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" target="_blank" class="case-study-link">Se projektet →</a>
+                    </div>
+                </div>
+
+                <!-- Sleepocalypse -->
+                <div class="case-study-card">
+                    <div class="case-study-image">
+                        <img src="sleepocalypse.png" alt="Sleepocalypse - Kreativ designutmaning med sömn och drömtema" class="case-image">
+                    </div>
+                    <div class="case-study-content">
+                        <h3 class="case-study-title">Sleepocalypse</h3>
+                        <p class="case-study-description">En kreativ designutmaning där temat var att visualisera sömn och drömmar i en spel-liknande miljö. Projektet kombinerar storytelling med unik visuell estetik.</p>
+                        <a href="https://www.figma.com/proto/xoZckJVxxs2WStpkc18rwE/Case-Study---Sleepocalypse?node-id=1-930&p=f&t=JS1zR3viCZG0r0nw-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" target="_blank" class="case-study-link">Se projektet →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">Om mig</h2>
+                <p class="about-text">Jag är en UX-Designer med passion för att skapa användarcentrerade lösningar där funktion möter kreativitet. Mitt fokus ligger på att förstå användarnas behov och omvandla dem till meningsfulla digitala upplevelser. Jag arbetar gärna iterativt, med prototyper och användartester som en naturlig del av processen.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Kontakt</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>Låt oss skapa något fantastiskt tillsammans!</p>
+                    <a href="mailto:din.email@example.com" class="email-link">carlseb.fredriksson@gmail.com</a>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Ditt namn" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Din e-post" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Ditt meddelande" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Skicka meddelande</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 UX Designer Portfolio. Alla rättigheter förbehållna.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
